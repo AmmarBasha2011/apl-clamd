@@ -1,20 +1,20 @@
 {
-  "name": "clamd",
-  "package": "clamd",
-  "version": "1.0.0",
-  "title": "مكتبة clamd — مكتبة clamd للغة APL للغة APL",
-  "description": "مكتبة clamd للغة APL. كلمات عربية للغة APL تلف حزمة clamd.",
-  "entry": "clamd_funcs.py",
-  "license": "PSF-2.0",
-  "python": ">=3.9",
-  "requires": [
-    "clamd"
-  ],
-  "libraries": [],
-  "keywords": [
-    "apl",
-    "arabic",
-    "clamd"
-  ],
-  "homepage": "https://github.com/AmmarBasha2011/apl-clamd"
+ "name": "clamd",
+ "package": "clamd",
+ "version": "1.0.0",
+ "title": "مكتبة clamd للغة APL",
+ "description": "مكتبة clamd للغة APL. كلمات عربية للغة APL تلف حزمة clamd.",
+ "entry": "clamd_funcs.py",
+ "license": "PSF-2.0",
+ "python": ">=3.9",
+ "requires": [
+  "clamd"
+ ],
+ "libraries": [],
+ "keywords": [
+  "apl",
+  "arabic",
+  "clamd"
+ ],
+ "homepage": "https://github.com/AmmarBasha2011/apl-clamd"
 }
