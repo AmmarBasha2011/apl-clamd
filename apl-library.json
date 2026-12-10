@@ -3,7 +3,7 @@
  "package": "clamd",
  "version": "1.0.0",
  "title": "مكتبة clamd للغة APL",
- "description": "مكتبة clamd للغة APL. كلمات عربية للغة APL تلف حزمة clamd.",
+ "description": "فحص الملفات عبر خادم ClamAV بأسماء عربية: الاتصال بالخادم ومعالجة أخطائه.",
  "entry": "clamd_funcs.py",
  "license": "PSF-2.0",
  "python": ">=3.9",
